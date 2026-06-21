@@ -1,5 +1,3 @@
-# Whole-Genome Hybrid Assembly & Annotation
-
 <div align="center">
 
 # 🔬 Whole-Genome Hybrid Assembly & Annotation
